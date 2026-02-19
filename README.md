@@ -93,6 +93,7 @@ I am particularly strong in:
 - Google Cybersecurity Certificate
 - Network Security (Coursera – NEMISA supported)
 - IT Support Training – CAPACITI (In Progress)
+- Cisco Certified Network Association(CCNA)
 
 ---
 
